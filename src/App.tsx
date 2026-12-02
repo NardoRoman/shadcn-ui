@@ -8,6 +8,7 @@ import { SwitchDemo } from "@/components/ui/SwitchDemo"
 import { TooltipDemo } from "@/components/ui/TooltipDemo"
 import { SheetDemo } from "@/components/ui/SheetDemo"
 import { CollapsibleDemo } from "@/components/ui/CollapsibleDemo"
+import { DropdownMenuDemo } from "@/components/ui/DropdownMenuDemo"
 
 export function App() {
   return (
@@ -23,6 +24,7 @@ export function App() {
         <TooltipDemo />
         <SheetDemo />
         <CollapsibleDemo />
+        <DropdownMenuDemo />
       </div>
     </div>
   )
