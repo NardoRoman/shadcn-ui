@@ -10,6 +10,7 @@ import { SheetDemo } from "@/components/ui/SheetDemo"
 import { CollapsibleDemo } from "@/components/ui/CollapsibleDemo"
 import { DropdownMenuDemo } from "@/components/ui/DropdownMenuDemo"
 import { AlertDialogDemo } from "@/components/ui/AlertDialogDemo"
+import { ProgressDemo } from "@/components/ui/ProgressDemo"
 
 export function App() {
   return (
@@ -27,6 +28,7 @@ export function App() {
         <CollapsibleDemo />
         <DropdownMenuDemo />
         <AlertDialogDemo />
+        <ProgressDemo />
       </div>
     </div>
   )
