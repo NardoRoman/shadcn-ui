@@ -13,6 +13,7 @@ import { AlertDialogDemo } from "@/components/ui/AlertDialogDemo"
 import { ProgressDemo } from "@/components/ui/ProgressDemo"
 import { SkeletonDemo } from "@/components/ui/SkeletonDemo"
 import { TabsDemo } from "@/components/ui/TabsDemo"
+import { AccordionDemo } from "@/components/ui/AccordionDemo"
 
 export function App() {
   return (
@@ -33,6 +34,7 @@ export function App() {
         <ProgressDemo />
         <SkeletonDemo />
         <TabsDemo />
+        <AccordionDemo />
       </div>
     </div>
   )
