@@ -15,6 +15,7 @@ import { SkeletonDemo } from "@/components/ui/SkeletonDemo"
 import { TabsDemo } from "@/components/ui/TabsDemo"
 import { AccordionDemo } from "@/components/ui/AccordionDemo"
 import { SliderDemo } from "@/components/ui/SliderDemo"
+import { CheckboxDemo } from "@/components/ui/CheckboxDemo"
 
 export function App() {
   return (
@@ -37,6 +38,7 @@ export function App() {
         <TabsDemo />
         <AccordionDemo />
         <SliderDemo />
+        <CheckboxDemo />
       </div>
     </div>
   )
