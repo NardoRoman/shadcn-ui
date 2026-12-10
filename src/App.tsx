@@ -16,6 +16,7 @@ import { TabsDemo } from "@/components/ui/TabsDemo"
 import { AccordionDemo } from "@/components/ui/AccordionDemo"
 import { SliderDemo } from "@/components/ui/SliderDemo"
 import { CheckboxDemo } from "@/components/ui/CheckboxDemo"
+import { SelectDemo } from "@/components/ui/SelectDemo"
 
 export function App() {
   return (
@@ -39,6 +40,7 @@ export function App() {
         <AccordionDemo />
         <SliderDemo />
         <CheckboxDemo />
+        <SelectDemo />
       </div>
     </div>
   )
