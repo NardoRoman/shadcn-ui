@@ -17,6 +17,7 @@ import { AccordionDemo } from "@/components/ui/AccordionDemo"
 import { SliderDemo } from "@/components/ui/SliderDemo"
 import { CheckboxDemo } from "@/components/ui/CheckboxDemo"
 import { SelectDemo } from "@/components/ui/SelectDemo"
+import { RadioGroupDemo } from "@/components/ui/RadioGroupDemo"
 
 export function App() {
   return (
@@ -41,6 +42,7 @@ export function App() {
         <SliderDemo />
         <CheckboxDemo />
         <SelectDemo />
+        <RadioGroupDemo />
       </div>
     </div>
   )
