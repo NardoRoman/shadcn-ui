@@ -18,6 +18,7 @@ import { SliderDemo } from "@/components/ui/SliderDemo"
 import { CheckboxDemo } from "@/components/ui/CheckboxDemo"
 import { SelectDemo } from "@/components/ui/SelectDemo"
 import { RadioGroupDemo } from "@/components/ui/RadioGroupDemo"
+import { HoverCardDemo } from "@/components/ui/HoverCardDemo"
 
 export function App() {
   return (
@@ -43,6 +44,7 @@ export function App() {
         <CheckboxDemo />
         <SelectDemo />
         <RadioGroupDemo />
+        <HoverCardDemo />
       </div>
     </div>
   )
