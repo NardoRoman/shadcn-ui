@@ -20,6 +20,7 @@ import { SelectDemo } from "@/components/ui/SelectDemo"
 import { RadioGroupDemo } from "@/components/ui/RadioGroupDemo"
 import { HoverCardDemo } from "@/components/ui/HoverCardDemo"
 import { ToggleDemo } from "@/components/ui/ToggleDemo"
+import { AvatarDemo } from "@/components/ui/AvatarDemo"
 
 export function App() {
   return (
@@ -47,6 +48,7 @@ export function App() {
         <RadioGroupDemo />
         <HoverCardDemo />
         <ToggleDemo />
+        <AvatarDemo />
       </div>
     </div>
   )
