@@ -22,6 +22,7 @@ import { HoverCardDemo } from "@/components/ui/HoverCardDemo"
 import { ToggleDemo } from "@/components/ui/ToggleDemo"
 import { AvatarDemo } from "@/components/ui/AvatarDemo"
 import { InputDemo } from "@/components/ui/InputDemo"
+import { TextareaDemo } from "@/components/ui/TextareaDemo"
 
 export function App() {
   return (
@@ -51,6 +52,7 @@ export function App() {
         <ToggleDemo />
         <AvatarDemo />
         <InputDemo />
+        <TextareaDemo />
       </div>
     </div>
   )
