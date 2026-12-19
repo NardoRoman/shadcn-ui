@@ -23,6 +23,7 @@ import { ToggleDemo } from "@/components/ui/ToggleDemo"
 import { AvatarDemo } from "@/components/ui/AvatarDemo"
 import { InputDemo } from "@/components/ui/InputDemo"
 import { TextareaDemo } from "@/components/ui/TextareaDemo"
+import { ToggleGroupDemo } from "@/components/ui/ToggleGroupDemo"
 
 export function App() {
   return (
@@ -53,6 +54,7 @@ export function App() {
         <AvatarDemo />
         <InputDemo />
         <TextareaDemo />
+        <ToggleGroupDemo />
       </div>
     </div>
   )
