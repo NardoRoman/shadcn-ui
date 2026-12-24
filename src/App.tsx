@@ -24,6 +24,7 @@ import { AvatarDemo } from "@/components/ui/AvatarDemo"
 import { InputDemo } from "@/components/ui/InputDemo"
 import { TextareaDemo } from "@/components/ui/TextareaDemo"
 import { ToggleGroupDemo } from "@/components/ui/ToggleGroupDemo"
+import { ContextMenuDemo } from "@/components/ui/ContextMenuDemo"
 
 export function App() {
   return (
@@ -55,6 +56,7 @@ export function App() {
         <InputDemo />
         <TextareaDemo />
         <ToggleGroupDemo />
+        <ContextMenuDemo />
       </div>
     </div>
   )
