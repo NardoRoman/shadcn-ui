@@ -27,6 +27,7 @@ import { ToggleGroupDemo } from "@/components/ui/ToggleGroupDemo"
 import { ContextMenuDemo } from "@/components/ui/ContextMenuDemo"
 import { ScrollAreaDemo } from "@/components/ui/ScrollAreaDemo"
 import { BreadcrumbDemo } from "@/components/ui/BreadcrumbDemo"
+import { PaginationDemo } from "@/components/ui/PaginationDemo"
 
 export function App() {
   return (
@@ -61,6 +62,7 @@ export function App() {
         <ContextMenuDemo />
         <ScrollAreaDemo />
         <BreadcrumbDemo />
+        <PaginationDemo />
       </div>
     </div>
   )
