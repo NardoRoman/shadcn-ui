@@ -28,10 +28,11 @@ import { ContextMenuDemo } from "@/components/ui/ContextMenuDemo"
 import { ScrollAreaDemo } from "@/components/ui/ScrollAreaDemo"
 import { BreadcrumbDemo } from "@/components/ui/BreadcrumbDemo"
 import { PaginationDemo } from "@/components/ui/PaginationDemo"
+import { WorkspaceShowcase } from "@/components/WorkspaceShowcase"
 
 export function App() {
   return (
-    <div className="flex min-h-svh p-6">
+    <div className="flex min-h-svh flex-col gap-10 p-6">
       <div className="flex w-full max-w-md min-w-0 flex-col items-start gap-4 text-sm leading-loose">
         <Button>Click me</Button>
         <ToastDemo />
@@ -64,6 +65,8 @@ export function App() {
         <BreadcrumbDemo />
         <PaginationDemo />
       </div>
+
+      <WorkspaceShowcase />
     </div>
   )
 }
