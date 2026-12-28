@@ -391,7 +391,7 @@ export function WorkspaceShowcase() {
   }
 
   return (
-    <section className="flex w-full max-w-4xl flex-col gap-6 border-t pt-10">
+    <section className="flex w-full max-w-4xl flex-col gap-6">
       {/* Header bar */}
       <div className="flex flex-wrap items-center justify-between gap-4">
         <div className="flex flex-col gap-1">

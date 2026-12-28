@@ -1,4 +1,14 @@
+import { useState } from "react"
 import { Button } from "@/components/ui/button"
+import { Badge } from "@/components/ui/badge"
+import {
+  Pagination,
+  PaginationContent,
+  PaginationItem,
+  PaginationLink,
+  PaginationNext,
+  PaginationPrevious,
+} from "@/components/ui/pagination"
 import { ToastDemo } from "@/components/ui/ToastDemo"
 import { AlertDemo } from "@/components/ui/AlertDemo"
 import { DialogDemo } from "@/components/ui/DialogDemo"
@@ -29,44 +39,120 @@ import { ScrollAreaDemo } from "@/components/ui/ScrollAreaDemo"
 import { BreadcrumbDemo } from "@/components/ui/BreadcrumbDemo"
 import { PaginationDemo } from "@/components/ui/PaginationDemo"
 import { WorkspaceShowcase } from "@/components/WorkspaceShowcase"
+import { MyPlayground } from "@/components/MyPlayground"
+
+const PAGES = [
+  { number: 1, title: "Componentes individuales" },
+  { number: 2, title: "Panel integrado" },
+  { number: 3, title: "Tu espacio" },
+] as const
 
 export function App() {
-  return (
-    <div className="flex min-h-svh flex-col gap-10 p-6">
-      <div className="flex w-full max-w-md min-w-0 flex-col items-start gap-4 text-sm leading-loose">
-        <Button>Click me</Button>
-        <ToastDemo />
-        <AlertDemo />
-        <DialogDemo />
-        <PopoverDemo />
-        <BadgeDemo />
-        <SwitchDemo />
-        <TooltipDemo />
-        <SheetDemo />
-        <CollapsibleDemo />
-        <DropdownMenuDemo />
-        <AlertDialogDemo />
-        <ProgressDemo />
-        <SkeletonDemo />
-        <TabsDemo />
-        <AccordionDemo />
-        <SliderDemo />
-        <CheckboxDemo />
-        <SelectDemo />
-        <RadioGroupDemo />
-        <HoverCardDemo />
-        <ToggleDemo />
-        <AvatarDemo />
-        <InputDemo />
-        <TextareaDemo />
-        <ToggleGroupDemo />
-        <ContextMenuDemo />
-        <ScrollAreaDemo />
-        <BreadcrumbDemo />
-        <PaginationDemo />
-      </div>
+  const [currentPage, setCurrentPage] = useState(1)
 
-      <WorkspaceShowcase />
+  function goToPage(e: React.MouseEvent, nextPage: number) {
+    e.preventDefault()
+    if (nextPage >= 1 && nextPage <= PAGES.length) {
+      setCurrentPage(nextPage)
+      window.scrollTo({ top: 0, behavior: "smooth" })
+    }
+  }
+
+  const activePage = PAGES[currentPage - 1]
+
+  return (
+    <div className="flex min-h-svh flex-col gap-6 p-6">
+      <header className="flex w-full max-w-4xl flex-wrap items-center justify-between gap-4 border-b pb-4">
+        <div className="flex items-center gap-2">
+          <Badge variant="secondary">
+            Página {activePage.number} de {PAGES.length}
+          </Badge>
+          <h1 className="text-sm font-medium text-muted-foreground">
+            {activePage.title}
+          </h1>
+        </div>
+
+        <Pagination className="mx-0 w-auto justify-end">
+          <PaginationContent>
+            <PaginationItem>
+              <PaginationPrevious
+                href="#"
+                text="Anterior"
+                onClick={(e) => goToPage(e, currentPage - 1)}
+                className={
+                  currentPage === 1 ? "pointer-events-none opacity-50" : ""
+                }
+              />
+            </PaginationItem>
+
+            {PAGES.map((page) => (
+              <PaginationItem key={page.number}>
+                <PaginationLink
+                  href="#"
+                  isActive={currentPage === page.number}
+                  onClick={(e) => goToPage(e, page.number)}
+                >
+                  {page.number}
+                </PaginationLink>
+              </PaginationItem>
+            ))}
+
+            <PaginationItem>
+              <PaginationNext
+                href="#"
+                text="Siguiente"
+                onClick={(e) => goToPage(e, currentPage + 1)}
+                className={
+                  currentPage === PAGES.length
+                    ? "pointer-events-none opacity-50"
+                    : ""
+                }
+              />
+            </PaginationItem>
+          </PaginationContent>
+        </Pagination>
+      </header>
+
+      <main className="flex w-full flex-1 flex-col items-start">
+        {currentPage === 1 && (
+          <div className="flex w-full max-w-md min-w-0 flex-col items-start gap-4 text-sm leading-loose">
+            <Button>Click me</Button>
+            <ToastDemo />
+            <AlertDemo />
+            <DialogDemo />
+            <PopoverDemo />
+            <BadgeDemo />
+            <SwitchDemo />
+            <TooltipDemo />
+            <SheetDemo />
+            <CollapsibleDemo />
+            <DropdownMenuDemo />
+            <AlertDialogDemo />
+            <ProgressDemo />
+            <SkeletonDemo />
+            <TabsDemo />
+            <AccordionDemo />
+            <SliderDemo />
+            <CheckboxDemo />
+            <SelectDemo />
+            <RadioGroupDemo />
+            <HoverCardDemo />
+            <ToggleDemo />
+            <AvatarDemo />
+            <InputDemo />
+            <TextareaDemo />
+            <ToggleGroupDemo />
+            <ContextMenuDemo />
+            <ScrollAreaDemo />
+            <BreadcrumbDemo />
+            <PaginationDemo />
+          </div>
+        )}
+
+        {currentPage === 2 && <WorkspaceShowcase />}
+
+        {currentPage === 3 && <MyPlayground />}
+      </main>
     </div>
   )
 }
