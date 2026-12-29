@@ -62,7 +62,7 @@ export function App() {
 
   return (
     <div className="flex min-h-svh flex-col gap-6 p-6">
-      <header className="flex w-full max-w-4xl flex-wrap items-center justify-between gap-4 border-b pb-4">
+      <header className="mx-auto flex w-full max-w-4xl flex-wrap items-center justify-between gap-4 border-b pb-4">
         <div className="flex items-center gap-2">
           <Badge variant="secondary">
             Página {activePage.number} de {PAGES.length}
@@ -113,7 +113,7 @@ export function App() {
         </Pagination>
       </header>
 
-      <main className="flex w-full flex-1 flex-col items-start">
+      <main className="mx-auto flex w-full max-w-4xl flex-1 flex-col items-start">
         {currentPage === 1 && (
           <div className="flex w-full max-w-md min-w-0 flex-col items-start gap-4 text-sm leading-loose">
             <Button>Click me</Button>
